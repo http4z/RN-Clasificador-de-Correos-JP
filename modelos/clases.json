@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "Trabajo",
+    "Personal",
+    "Promociones",
+    "Social",
+    "Spam"
+  ]
+}

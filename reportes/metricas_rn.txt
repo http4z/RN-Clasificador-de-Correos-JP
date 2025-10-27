@@ -1,0 +1,28 @@
+RN Correos — Reporte de métricas
+Fecha: 2025-10-26 23:38:35
+Seed usada: 233242119
+Partición: ESTRATIFICADO 70/15/15
+Tamaños: train=2800  val=600  test=600
+Conteo total por clase:
+  - Trabajo: 800
+  - Personal: 800
+  - Promociones: 800
+  - Social: 800
+  - Spam: 800
+Distribución por split:
+  train: {'Trabajo': 560, 'Personal': 560, 'Promociones': 560, 'Social': 560, 'Spam': 560}
+  val  : {'Trabajo': 120, 'Personal': 120, 'Promociones': 120, 'Social': 120, 'Spam': 120}
+  test : {'Trabajo': 120, 'Personal': 120, 'Promociones': 120, 'Social': 120, 'Spam': 120}
+
+Hiperparámetros:
+  Dense(128, relu) -> Dropout(0.4) -> Dense(5, softmax)
+  Adam(lr=0.001); batch_size=32; epochs=1000; EarlyStopping(patience=10)
+  Vectorizador: Tfidf(ngram_range=(1,2), min_df=1, max_df=0.95, max_features=20000)
+
+Resultados:
+  [train] acc=0.8693  f1m=0.8694
+  [val]   acc=0.8000  f1m=0.8003
+  [test]  acc=0.8067  f1m=0.8066
+
+Artefactos: modelos/rn_mejor.keras, modelos/rn.keras, modelos/vectorizador_tfidf.pkl,
+           reportes/curvas_rn.png, reportes/matriz_confusion_rn.png, reportes/metricas_rn.txt

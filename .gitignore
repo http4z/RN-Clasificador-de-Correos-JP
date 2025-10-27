@@ -1,0 +1,14 @@
+redneuronal/
+redneuronal
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+
+.vscode/
+.idea/
